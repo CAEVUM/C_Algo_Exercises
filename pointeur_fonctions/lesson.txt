@@ -1,0 +1,4 @@
+control flow ? 
+no scanf in functions 
+no printf in functions 
+    unless it s asked 
